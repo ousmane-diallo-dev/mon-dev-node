@@ -1,0 +1,6 @@
+
+=== Rapport Système ===
+Nom de l'OS : Windows_NT
+Architecture : x64
+Mémoire totale : 16239.65 MB
+Mémoire libre : 10056.12 MB
